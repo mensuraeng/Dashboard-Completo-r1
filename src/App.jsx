@@ -1,6 +1,6 @@
-import Sidebar   from './components/Sidebar'
-import Header    from './components/Header'
-import Dashboard from './pages/Dashboard'
+import Sidebar from './components/Sidebar'
+import Header from './components/Header'
+import MensuraDashboard from './pages/MensuraDashboard'
 
 export default function App() {
   return (
@@ -8,7 +8,7 @@ export default function App() {
       <Sidebar />
       <div className="flex flex-1 flex-col overflow-hidden">
         <Header />
-        <Dashboard />
+        <MensuraDashboard />
       </div>
     </div>
   )
