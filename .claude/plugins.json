@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "description": "Claude Code plugins configuration for Dashboard Completo project",
+  "marketplaces": [
+    {
+      "name": "rube-cc-skills",
+      "source": "rube-de/cc-skills",
+      "description": "Collection of Claude Code skills and utilities",
+      "url": "https://github.com/rube-de/cc-skills"
+    }
+  ],
+  "plugins": [
+    {
+      "name": "project-manager",
+      "marketplace": "rube-cc-skills",
+      "fullName": "project-manager@rube-cc-skills",
+      "description": "Project management and organization utilities for Claude Code",
+      "version": "latest",
+      "scope": "user",
+      "installed": true
+    }
+  ],
+  "setup": {
+    "instructions": [
+      "To install plugins locally, run:",
+      "  claude plugin marketplace add rube-de/cc-skills",
+      "  claude plugin install project-manager@rube-cc-skills"
+    ],
+    "lastUpdated": "2026-03-25"
+  }
+}
